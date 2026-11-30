@@ -1,1 +1,6 @@
 <img width="1920" height="1080" alt="creation_cute" src="https://github.com/user-attachments/assets/7abe4c6a-6815-4b68-a97f-c6629ab51f4e" />
+<img width="1080" height="1920" alt="colle_dispo" src="https://github.com/user-attachments/assets/4b79e4e1-1e92-4883-9571-2009e3b6ead2" />
+<img width="1080" height="1920" alt="Plan de travail" src="https://github.com/user-attachments/assets/47a6ce78-77d7-42bc-9e52-42ab9020bb52" />
+<img width="1080" height="1920" alt="Figurine" src="https://github.com/user-attachments/assets/c3869e04-39f1-4dea-badb-212076477d2b" />
+<img width="1080" height="1920" alt="Decor" src="https://github.com/user-attachments/assets/53e7a195-9e10-4231-bcd8-a0fa23123f15" />
+<img width="1920" height="1080" alt="creations" src="https://github.com/user-attachments/assets/4a6cc4a7-becb-4d9b-a972-f9abf7e7406c" />
