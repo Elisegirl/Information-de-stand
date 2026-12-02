@@ -11,5 +11,6 @@ Decor
 creations
 <img width="1920" height="1080" alt="creations" src="https://github.com/user-attachments/assets/4a6cc4a7-becb-4d9b-a972-f9abf7e7406c" />
 Acceuil site
-<img width="1600" height="1600" alt="acceuil_site_stand" src="https://github.com/user-attachments/assets/f7719408-3271-49d9-b166-b1db67fdb5ea" />
+<img width="1600" height="1600" alt="acceuil_site_stand" src="https://github.com/user-attachments/assets/99fa6b3e-e3de-4fd3-bec8-ed5c477838b3" />
+
 
